@@ -2,7 +2,7 @@
 
 ### I help product businesses stop running out of what sells and stop buying what doesn't.
 
-**Independent planning consultant** · Demand & supply planning · Inventory · S&OP · Planning automation<br>
+**Independent planning consultant** · Demand & supply planning · Inventory · Inventory finance · S&OP · Planning automation<br>
 10 years in FMCG distribution, e-commerce (Amazon FBA, Walmart) and manufacturing · Istanbul, working remotely
 
 [**Message me on LinkedIn**](https://www.linkedin.com/in/duygu-oktar-65154b214/)
@@ -15,6 +15,7 @@
 |---|---|
 | Best sellers run out while cash sits in slow stock | Reorder points, safety stock and a daily list of what to buy, how much and by when |
 | The forecast lives in one person's spreadsheet | A rolling forecast by SKU and region that sales and supply both work from |
+| A product looks profitable but ties up cash for months | Financing cost and real margin, product by product |
 | Stock expires in the warehouse | Lot-level aging and expiry-risk review, early enough to act |
 | Reports take days and nobody trusts the numbers | Dashboards fed from your ERP, with key figures checked by a second method |
 
@@ -57,6 +58,28 @@ Most planners hand you a spreadsheet. Most developers have never placed a purcha
 
 ---
 
+## Where stock meets cash
+
+Stock is money on a shelf. I work out what it costs, how fast it turns, and when it comes back as cash.
+
+<img src="assets/margin-after-financing.png" alt="Gross margin and margin after financing for 12 products. Two products lose money after financing (fictional data)" width="100%">
+
+| The question | What I calculate |
+|---|---|
+| Does this product still make money after financing? | Financing cost per SKU: stock, customer credit and supplier credit |
+| How fast does stock turn? | Inventory turnover and days in stock, by product and category |
+| When do customers really pay? | Average payment days weighted by invoice, against agreed terms |
+| How much stock will we hold at year end? | Month-by-month forecast with lower and higher sales scenarios |
+| What will expire before it sells? | Expiry risk by lot, in units and in value |
+
+<img src="assets/inventory-finance.png" alt="Four charts: days in stock, agreed and actual payment days, year-end stock forecast, and stock value at risk of expiry (fictional data)" width="100%">
+
+**[Open the sample workbook (Excel)](https://github.com/duyguoktar/duyguoktar/raw/main/inventory-finance.xlsx)**
+
+Live formulas, no macros. Change the cost of money or the sales growth and every answer updates. All data is fictional.
+
+---
+
 ## Try it on your own products, free
 
 **[Download Reorder Check (Excel)](https://github.com/duyguoktar/duyguoktar/raw/main/reorder-check.xlsx)**
@@ -75,6 +98,9 @@ No macros, no sign-up, and your data stays on your computer.
 - Replaced declared supplier lead times with actual order-to-receipt times
 - Set up daily stock-out alerts and a monthly shelf-life review by lot
 - Built the next-year demand forecast and budget at region and SKU level
+- Calculated financing cost and profit after financing for each SKU
+- Compared agreed payment terms with the days customers actually take
+- Forecast year-end inventory value and tracked inventory turnover
 
 **US e-commerce company, Amazon FBA and Walmart**
 - Planned demand and allocation across Amazon US, Amazon Canada and Walmart US
